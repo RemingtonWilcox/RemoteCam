@@ -915,6 +915,12 @@ Don't ask me for my camera password.`;
       (tip ? `<span>${tip}</span>` : '');
   }
 
+  // Visible tip links (hero line, closer button): shown only when S.support is set
+  if (S.support) {
+    $$('[data-support]').forEach((el) => { el.href = S.support; el.hidden = false; });
+    const line = $('#heroSupport'); if (line) line.hidden = false;
+  }
+
   // A quiet thank-you once someone has actually downloaded it
   const thanks = $('#thanks');
   if (thanks) {

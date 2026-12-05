@@ -1044,3 +1044,6 @@ body::after {
 }
 
 [hidden] { display: none !important; }
+
+.support-line { margin-top: 6px; }
+.support-line a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
